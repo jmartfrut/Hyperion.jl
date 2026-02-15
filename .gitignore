@@ -4,3 +4,10 @@
 /Manifest*.toml
 /docs/Manifest*.toml
 /docs/build/
+
+.DS_Store
+Manifest.toml
+results/
+debug/
+data/sims/
+.vscode/
