@@ -1,14 +1,14 @@
-using Volta
+using Hyperion
 using Documenter
 
-DocMeta.setdocmeta!(Volta, :DocTestSetup, :(using Volta); recursive=true)
+DocMeta.setdocmeta!(Hyperion, :DocTestSetup, :(using Hyperion); recursive=true)
 
 makedocs(;
-    modules=[Volta],
+    modules=[Hyperion],
     authors="MultiSimOLAB",
-    sitename="Volta.jl",
+    sitename="Hyperion.jl",
     format=Documenter.HTML(;
-        canonical="https://jmartfrut.github.io/Volta.jl",
+        canonical="https://jmartfrut.github.io/Hyperion.jl",
         edit_link="main",
         assets=String[],
     ),
@@ -18,6 +18,6 @@ makedocs(;
 )
 
 deploydocs(;
-    repo="github.com/jmartfrut/Volta.jl",
+    repo="github.com/jmartfrut/Hyperion.jl",
     devbranch="main",
 )
